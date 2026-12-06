@@ -3,7 +3,7 @@
 **What attackers actually type when they knock on your door.** These lists are generated from [LureScope](https://lurescope.com)'s own passive sensor network — real brute-force telemetry, not recycled wordlists, not crowdsourced reports.
 
 <!--STATS:BEGIN-->
-> **4,800,387 attack events · 49,229 unique IPs · 180 countries** — and counting. Observation window opened 2026-07-28.
+> **5,209,776 attack events · 51,244 unique IPs · 181 countries** — and counting. Observation window opened 2026-07-28.
 <!--STATS:END-->
 > **Live free tools:** [Have attackers tried it?](https://lurescope.com/wordcheck) · [Daily blocklist](https://lurescope.com/blocklist) · [Network stats](https://lurescope.com/stats) · [Threat reports](https://lurescope.com/reports)
 
